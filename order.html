@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Order Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <body>
+
+<div class="order-container">
+
+  <h2>Place Your Order</h2>
+
+ <form onsubmit="sendToTelegram(); return false;" class="order-form">
+
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <textarea id="order" placeholder="What do you want to order?" required></textarea>
+
+    <button type="submit">Send Order</button>
+
+  </form>
+
+</div>
+<script>
+function sendToTelegram() {
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let order = document.getElementById("order").value;
+
+  let message =
+    `Hello Sabawit Order:%0A` +
+    `Name: ${name}%0A` +
+    `Phone: ${phone}%0A` +
+    `Order: ${order}`;
+
+  let url = "https://t.me/sabawit24";
+
+ window.open(url, "_blank");
+}
+</script>
+
+<div class="contact-info">
+
+  <h3>Sabawit Begena</h3>
+
+  <p>📍  Addis Ababa</p>
+  <p>📞 +251 99 186 0006</p>
+  <p>✉ sabawit@gmail.com</p>
+
+  <div class="socials">
+    <a href="https://wa.me/251991860006" target="_blank">WhatsApp</a>
+    <a href="https://t.me/sabawit24" target="_blank">Telegram</a>
+    <a href="#">Instagram</a>
+  </div>
+
+</div>
+
+</body>
